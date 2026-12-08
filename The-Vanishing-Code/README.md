@@ -1,6 +1,6 @@
 # OOP Midterm Prep
 
-My C++ programs for the OOP (CC-211) midterm preparation, "The Case of the Vanishing Code", written 29 November – 5 December 2026 in Dev-C++.
+My C++ programs for the OOP (CC-211) midterm preparation, "The Case of the Vanishing Code", written 29 November – 8 December 2026 in Dev-C++.
 
 Statements 1–17 (Lectures 1–6):
 
@@ -18,3 +18,12 @@ Statements 18–27 (Lectures 6–8):
 - Statement 25: Lecture 7 — Destructor, Block Scope (Clue)
 - Statement 26: Lecture 7 — Destructor, Block Scope (CaseFile and Suspect)
 - Statement 27: Lecture 8 — Inline Member Function (Clue)
+
+Statements 28–32 (Lectures 8–9):
+
+- Statement 28: Lecture 8 — Inline Functions (isSealed)
+- Statement 29: Lecture 8 — Inline Functions (Suspect, Highest Suspicion)
+- Statement 29 (array version): Lecture 8 — Inline Functions (Suspect Array, Highest Suspicion)
+- Statement 30: Lecture 9 — Function Overloading
+- Statement 31: Lecture 9 — Function Overloading
+- Statement 32: Lecture 9 — Function Overloading
