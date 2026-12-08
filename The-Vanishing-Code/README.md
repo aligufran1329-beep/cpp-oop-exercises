@@ -27,3 +27,14 @@ Statements 28–32 (Lectures 8–9):
 - Statement 30: Lecture 9 — Function Overloading
 - Statement 31: Lecture 9 — Function Overloading
 - Statement 32: Lecture 9 — Function Overloading
+
+Statements 33–40 (Lectures 10–12):
+
+- Statement 33: Lecture 10 — Function Templates (findBigger)
+- Statement 34: Lecture 10 — Function Templates (showPair)
+- Statement 35: Lecture 10 — Function Templates (isSame)
+- Statement 36: Lecture 11 — Class Templates (EvidenceBox, string)
+- Statement 37: Lecture 11 — Class Templates (EvidenceBox, int and string)
+- Statement 38: Lecture 11 — Class Templates (EvidenceBox, Clue)
+- Statement 39: Lecture 12 — Arrays and Vectors (Suspect Array)
+- Statement 40: Lecture 12 — Arrays and Vectors (vector, Clue)
